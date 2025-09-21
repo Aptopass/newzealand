@@ -1,0 +1,19 @@
+[
+    {
+        "question": "What is the default speed limit in urban areas in New Zealand?",
+        "options": ["30 km/h", "40 km/h", "50 km/h", "60 km/h"],
+        "correctAnswer": 2,
+        "explanation": "The default speed limit in urban areas in New Zealand is 50 km/h unless otherwise posted."
+    },
+    {
+        "question": "What does a blue circle with a red border and a number indicate?",
+        "options": [
+            "Speed limit",
+            "No parking",
+            "No stopping",
+            "Mandatory direction"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A blue circle with a red border and a number indicates a speed limit in New Zealand."
+    }
+]
